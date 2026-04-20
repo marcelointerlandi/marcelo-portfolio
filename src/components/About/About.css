@@ -1,0 +1,77 @@
+.about { background: var(--bg-2); }
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 80px;
+  align-items: center;
+}
+.about__avatar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+.about__avatar-inner {
+  width: 200px; height: 200px;
+  background: linear-gradient(135deg,var(--primary),var(--secondary));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3.5rem; font-weight: 900; color: #fff;
+  position: relative; z-index: 1;
+}
+.about__avatar-photo {
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  position: relative; z-index: 1;
+  border: 3px solid var(--primary);
+}
+.about__avatar-ring {
+  position: absolute; top: -10px; left: 50%; transform: translateX(-50%);
+  width: 220px; height: 220px; border-radius: 50%;
+  border: 2px dashed rgba(108,99,255,.3);
+  animation: spin 20s linear infinite;
+}
+.about__badge {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(16,185,129,.15);
+  border: 1px solid rgba(16,185,129,.3);
+  color: var(--success);
+  padding: 8px 16px; border-radius: 50px;
+  font-size: .85rem; font-weight: 600;
+}
+.about__badge svg { width:16px; height:16px; }
+
+.about__subtitle {
+  font-size: 1.4rem; font-weight: 700; color: #fff;
+  margin-bottom: 20px; line-height: 1.3;
+}
+.about__content p { color: var(--text-muted); margin-bottom: 16px; }
+
+.about__highlights {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; margin-top: 32px;
+}
+.highlight {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  transition: var(--transition);
+}
+.highlight:hover {
+  border-color: var(--border); background: var(--bg-card-hover); transform: translateY(-2px);
+}
+.highlight svg { width:22px; height:22px; color:var(--primary); flex-shrink:0; margin-top:2px; }
+.highlight strong { display:block; font-size:.9rem; color:#fff; margin-bottom:2px; }
+.highlight span   { font-size:.8rem; color:var(--text-muted); }
+
+@media (max-width: 768px) {
+  .about__grid      { grid-template-columns: 1fr; gap: 40px; }
+  .about__highlights{ grid-template-columns: 1fr; }
+  .about__image-wrap{ display:flex; justify-content:center; }
+}

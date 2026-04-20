@@ -1,0 +1,50 @@
+.services { background: var(--bg); }
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 36px 28px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content:''; position:absolute; top:0; left:0; right:0; height:3px;
+  background: linear-gradient(90deg,var(--primary),var(--secondary));
+  transform: scaleX(0); transform-origin: left; transition: var(--transition);
+}
+.service-card:hover { border-color:var(--border); background:var(--bg-card-hover); transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+.service-card:hover::before { transform:scaleX(1); }
+.service-card--featured { border-color:rgba(108,99,255,.4); background:linear-gradient(135deg,rgba(108,99,255,.08),var(--bg-card)); }
+.service-card--featured::before { transform:scaleX(1); }
+
+.service-card__badge {
+  position:absolute; top:16px; right:16px;
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:#fff; font-size:.7rem; font-weight:700;
+  padding:4px 12px; border-radius:50px;
+  letter-spacing:.04em; text-transform:uppercase;
+}
+.service-card__icon {
+  width:56px; height:56px;
+  background:rgba(108,99,255,.12);
+  border:1px solid rgba(108,99,255,.25);
+  border-radius:var(--radius);
+  display:flex; align-items:center; justify-content:center;
+  margin-bottom:24px; transition:var(--transition);
+}
+.service-card__icon svg { width:28px; height:28px; color:var(--primary); }
+.service-card:hover .service-card__icon { background:rgba(108,99,255,.2); transform:scale(1.05); }
+.service-card h3 { font-size:1.15rem; font-weight:700; color:#fff; margin-bottom:12px; }
+.service-card p  { font-size:.9rem; color:var(--text-muted); line-height:1.7; margin-bottom:20px; }
+.service-card__list { display:flex; flex-direction:column; gap:6px; }
+.service-card__list li { font-size:.85rem; color:var(--text-muted); padding-left:16px; position:relative; }
+.service-card__list li::before { content:'→'; position:absolute; left:0; color:var(--primary); font-size:.75rem; }
+
+@media (max-width: 1024px) { .services__grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width: 768px)  { .services__grid { grid-template-columns:1fr; } }
