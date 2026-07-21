@@ -39,6 +39,11 @@
 .work-card__body { padding:24px; }
 .work-card__body h3 { font-size:1rem; font-weight:700; color:#fff; margin-bottom:8px; }
 .work-card__body p  { font-size:.85rem; color:var(--text-muted); line-height:1.6; margin-bottom:16px; }
+.work-card__link {
+  display:inline-block; margin-top:14px; font-size:.8rem; font-weight:600;
+  color:var(--primary); text-decoration:none; transition:var(--transition);
+}
+.work-card__link:hover { opacity:.75; }
 .work-card__tags { display:flex; gap:8px; flex-wrap:wrap; }
 .work-card__tags span {
   font-size:.75rem; font-weight:600; padding:3px 10px; border-radius:50px;

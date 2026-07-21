@@ -27,8 +27,8 @@ export default function Hero() {
     return () => clearTimeout(t)
   }, [])
 
-  const projects = useCounter(20,  2000, statsVisible)
-  const years    = useCounter(2,   1500, statsVisible)
+  const projects = useCounter(6,   2000, statsVisible)
+  const years    = useCounter(3,   1500, statsVisible)
   const satisfy  = useCounter(100, 2200, statsVisible)
 
   return (
@@ -50,7 +50,7 @@ export default function Hero() {
             <span className="hero__cursor">|</span>
           </div>
           <p className="hero__description">
-            Diseño y desarrollo soluciones web para negocios, comercios y profesionales: desde tiendas ecommerce hasta páginas de gimnasios, dietéticas, blanquerías y mucho más. Código limpio, diseño moderno y resultados reales.
+            Diseño y desarrollo aplicaciones web completas: frontend, backend, base de datos y deploy en producción. Proyectos reales para negocios, comercios y organizaciones.
           </p>
           <div className="hero__actions">
             <a href="#trabajos" className="btn btn--primary">Ver mis trabajos</a>
@@ -107,15 +107,15 @@ export default function Hero() {
                 {': [\n    '}
                 <span className="c-str">"React"</span>
                 {', '}
-                <span className="c-str">"Node.js"</span>
+                <span className="c-str">"Next.js"</span>
                 {',\n    '}
-                <span className="c-str">"Java"</span>
+                <span className="c-str">"Node.js"</span>
                 {', '}
-                <span className="c-str">"JavaScript"</span>
+                <span className="c-str">"Express"</span>
                 {',\n    '}
                 <span className="c-str">"MySQL"</span>
                 {', '}
-                <span className="c-str">"PostgreSQL"</span>
+                <span className="c-str">"MongoDB"</span>
                 {'\n  ],\n  '}
                 <span className="c-prop">disponible</span>
                 {': '}

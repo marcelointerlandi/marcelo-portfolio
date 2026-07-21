@@ -5,24 +5,35 @@ const CATEGORIES = [
   {
     title: 'Frontend',
     techs: [
-      { id:'html',  label:'HTML5',      abbr:'H5'  },
-      { id:'css',   label:'CSS3',       abbr:'CSS' },
-      { id:'js',    label:'JavaScript', abbr:'JS'  },
-      { id:'react', label:'React',      abbr:'Re'  },
+      { id:'html',   label:'HTML5',      abbr:'H5'  },
+      { id:'css',    label:'CSS3',       abbr:'CSS' },
+      { id:'js',     label:'JavaScript', abbr:'JS'  },
+      { id:'react',  label:'React',      abbr:'Re'  },
+      { id:'next',   label:'Next.js',    abbr:'Nx'  },
+      { id:'vite',   label:'Vite',       abbr:'Vi'  },
     ],
   },
   {
     title: 'Backend',
     techs: [
-      { id:'node',   label:'Node.js',    abbr:'No'  },
-      { id:'java',   label:'Java',       abbr:'Jv'  },
+      { id:'node',    label:'Node.js',  abbr:'No'  },
+      { id:'express', label:'Express',  abbr:'Ex'  },
+      { id:'python',  label:'Python',   abbr:'Py'  },
     ],
   },
   {
     title: 'Base de datos',
     techs: [
-      { id:'mysql',  label:'MySQL',      abbr:'SQL' },
-      { id:'pg',     label:'PostgreSQL', abbr:'PG'  },
+      { id:'mysql',   label:'MySQL',    abbr:'SQL' },
+      { id:'mongo',   label:'MongoDB',  abbr:'MG'  },
+    ],
+  },
+  {
+    title: 'Deploy & DevOps',
+    techs: [
+      { id:'linux',   label:'Linux',    abbr:'Lin' },
+      { id:'nginx',   label:'Nginx',    abbr:'Ng'  },
+      { id:'git',     label:'Git',      abbr:'Git' },
     ],
   },
 ]
@@ -31,9 +42,9 @@ const SKILLS = [
   { label:'Desarrollo Frontend',  pct: 88 },
   { label:'Desarrollo Backend',   pct: 82 },
   { label:'Bases de datos',       pct: 85 },
-  { label:'Ecommerce & Pagos',    pct: 90 },
-  { label:'SEO & Performance',    pct: 78 },
-  { label:'UI/UX Design',         pct: 80 },
+  { label:'APIs REST',            pct: 87 },
+  { label:'Deploy & DevOps',      pct: 75 },
+  { label:'UI/UX Design',         pct: 78 },
 ]
 
 function SkillBar({ label, pct, animate }) {

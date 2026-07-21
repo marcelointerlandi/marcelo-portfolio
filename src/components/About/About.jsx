@@ -68,13 +68,13 @@ export default function About() {
 
           <div className="about__content reveal" ref={contentRef}>
             <h3 className="about__subtitle">
-              Programador Full Stack orientado a resultados
+              Desarrollador Full Stack orientado a resultados
             </h3>
             <p>
-              Soy un desarrollador web con 2 años de experiencia creando soluciones digitales para negocios, comercios y profesionales. Me especializo en tiendas ecommerce, páginas para gimnasios, dietéticas, blanquerías, médicos, abogados y organizaciones.
+              Soy Marcelo Interlandi, desarrollador Full Stack de Necochea, Argentina. Cursando el último semestre de la Tecnicatura Universitaria en Programación en la UTN. Construyo aplicaciones web completas con proyectos reales funcionando en producción.
             </p>
             <p>
-              Trabajo con React, Node.js, Java y bases de datos relacionales (MySQL, PostgreSQL) para entregar productos modernos, rápidos y fáciles de administrar. Cada proyecto lo tomo con la misma dedicación que si fuera el mío.
+              Trabajo con React, Next.js, Node.js/Express, MySQL y MongoDB. Tengo experiencia en deploy sobre servidores Linux con Nginx y PM2. Mi background en ventas y gestión de negocios me da una perspectiva orientada al usuario real.
             </p>
 
             <div className="about__highlights">
