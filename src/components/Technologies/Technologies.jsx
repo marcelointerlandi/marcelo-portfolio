@@ -8,9 +8,11 @@ const CATEGORIES = [
       { id:'html',   label:'HTML5',      abbr:'H5'  },
       { id:'css',    label:'CSS3',       abbr:'CSS' },
       { id:'js',     label:'JavaScript', abbr:'JS'  },
+      { id:'ts',     label:'TypeScript', abbr:'TS'  },
       { id:'react',  label:'React',      abbr:'Re'  },
       { id:'next',   label:'Next.js',    abbr:'Nx'  },
       { id:'vite',   label:'Vite',       abbr:'Vi'  },
+      { id:'tailwind', label:'Tailwind CSS', abbr:'Tw' },
     ],
   },
   {
@@ -19,13 +21,15 @@ const CATEGORIES = [
       { id:'node',    label:'Node.js',  abbr:'No'  },
       { id:'express', label:'Express',  abbr:'Ex'  },
       { id:'python',  label:'Python',   abbr:'Py'  },
+      { id:'java',    label:'Java',     abbr:'Jv'  },
     ],
   },
   {
     title: 'Base de datos',
     techs: [
       { id:'mysql',   label:'MySQL',    abbr:'SQL' },
-      { id:'mongo',   label:'MongoDB',  abbr:'MG'  },
+      { id:'prisma',    label:'Prisma',    abbr:'Pr'  },
+      { id:'sequelize', label:'Sequelize', abbr:'Sq'  },
     ],
   },
   {
@@ -33,6 +37,8 @@ const CATEGORIES = [
     techs: [
       { id:'linux',   label:'Linux',    abbr:'Lin' },
       { id:'nginx',   label:'Nginx',    abbr:'Ng'  },
+      { id:'pm2',     label:'PM2',      abbr:'PM2' },
+      { id:'netlify', label:'Netlify',  abbr:'Nf'  },
       { id:'git',     label:'Git',      abbr:'Git' },
     ],
   },

@@ -46,6 +46,8 @@ export default function Footer() {
             >
               WhatsApp directo
             </a>
+            <a href="https://github.com/marcelointerlandi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/marcelo-interlandi-634514213/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
         </div>
 

@@ -27,7 +27,7 @@ export default function Hero() {
     return () => clearTimeout(t)
   }, [])
 
-  const projects = useCounter(6,   2000, statsVisible)
+  const projects = useCounter(8,   2000, statsVisible)
   const years    = useCounter(3,   1500, statsVisible)
   const satisfy  = useCounter(100, 2200, statsVisible)
 
@@ -50,11 +50,12 @@ export default function Hero() {
             <span className="hero__cursor">|</span>
           </div>
           <p className="hero__description">
-            Diseño y desarrollo aplicaciones web completas: frontend, backend, base de datos y deploy en producción. Proyectos reales para negocios, comercios y organizaciones.
+            Diseño y desarrollo aplicaciones web completas: frontend, backend, base de datos y deploy en producción. Proyectos reales en producción para negocios, medios y organizaciones.
           </p>
           <div className="hero__actions">
             <a href="#trabajos" className="btn btn--primary">Ver mis trabajos</a>
             <a href="#contacto" className="btn btn--outline">Hablemos</a>
+            <a href="/CV_Marcelo_Interlandi.pdf" className="btn btn--outline" download>Descargar CV</a>
           </div>
           <div className="hero__stats">
             <div className="stat">
@@ -115,7 +116,7 @@ export default function Hero() {
                 {',\n    '}
                 <span className="c-str">"MySQL"</span>
                 {', '}
-                <span className="c-str">"MongoDB"</span>
+                <span className="c-str">"TypeScript"</span>
                 {'\n  ],\n  '}
                 <span className="c-prop">disponible</span>
                 {': '}

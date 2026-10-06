@@ -28,6 +28,11 @@
 .tech-item__icon--java   { background:rgba(237,117,21,.15); color:#ed7515; border:1px solid rgba(237,117,21,.25); }
 .tech-item__icon--mysql  { background:rgba(0,117,143,.15);  color:#00758f; border:1px solid rgba(0,117,143,.25); }
 .tech-item__icon--mongo  { background:rgba(71,162,72,.15);  color:#47a248; border:1px solid rgba(71,162,72,.25); }
+.tech-item__icon--ts, .tech-item__icon--prisma, .tech-item__icon--sequelize { background:rgba(49,120,198,.15); color:#4a9eed; border:1px solid rgba(49,120,198,.25); }
+.tech-item__icon--next, .tech-item__icon--express, .tech-item__icon--linux, .tech-item__icon--git, .tech-item__icon--pm2 { background:rgba(255,255,255,.07); color:#d8d8e6; border:1px solid rgba(255,255,255,.14); }
+.tech-item__icon--vite    { background:rgba(189,52,254,.15); color:#bd7bff; border:1px solid rgba(189,52,254,.25); }
+.tech-item__icon--tailwind, .tech-item__icon--netlify { background:rgba(56,189,248,.15); color:#38bdf8; border:1px solid rgba(56,189,248,.25); }
+.tech-item__icon--nginx   { background:rgba(0,150,57,.15);  color:#2fbf71; border:1px solid rgba(0,150,57,.25); }
 .tech-item__icon--pg     { background:rgba(51,103,145,.15); color:#336791; border:1px solid rgba(51,103,145,.25); }
 
 .skills { display:grid; grid-template-columns:1fr 1fr; gap:28px; }

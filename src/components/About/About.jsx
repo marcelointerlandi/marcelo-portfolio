@@ -71,11 +71,17 @@ export default function About() {
               Desarrollador Full Stack orientado a resultados
             </h3>
             <p>
-              Soy Marcelo Interlandi, desarrollador Full Stack de Necochea, Argentina. Cursando el último semestre de la Tecnicatura Universitaria en Programación en la UTN. Construyo aplicaciones web completas con proyectos reales funcionando en producción.
+              Soy Marcelo Interlandi, desarrollador Full Stack de Necochea, Argentina. Estoy cursando la última materia de la Tecnicatura Universitaria en Programación en la UTN. Construyo aplicaciones web completas, con sitios reales funcionando en producción: un diario digital, el sitio de un sindicato y sus clínicas, y el de un estudio jurídico.
             </p>
             <p>
-              Trabajo con React, Next.js, Node.js/Express, MySQL y MongoDB. Tengo experiencia en deploy sobre servidores Linux con Nginx y PM2. Mi background en ventas y gestión de negocios me da una perspectiva orientada al usuario real.
+              Trabajo con React, Next.js, TypeScript, Node.js/Express y MySQL, y despliego en servidores Linux con Nginx y PM2. Antes de programar pasé más de 20 años en ventas y gestión de negocios, cinco de ellos en Estados Unidos: hablo inglés avanzado y pienso cada proyecto desde el cliente que lo va a usar.
             </p>
+
+            <div className="about__links">
+              <a href="/CV_Marcelo_Interlandi.pdf" className="btn btn--primary" download>Descargar CV</a>
+              <a href="https://github.com/marcelointerlandi" target="_blank" rel="noopener noreferrer" className="btn btn--outline">GitHub</a>
+              <a href="https://www.linkedin.com/in/marcelo-interlandi-634514213/" target="_blank" rel="noopener noreferrer" className="btn btn--outline">LinkedIn</a>
+            </div>
 
             <div className="about__highlights">
               {HIGHLIGHTS.map(({ title, desc, icon }) => (
